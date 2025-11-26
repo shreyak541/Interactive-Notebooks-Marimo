@@ -1,0 +1,57 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.1"
+  },
+  "cells": [
+    {
+      "id": "Xref",
+      "code_hash": "f51b465adf0b7f70712a1335e38caed4",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><hr />\n<h2 id=\"about-this-notebook\">About This Notebook</h2>\n<span class=\"paragraph\">This interactive notebook demonstrates:</span>\n<ol>\n<li><strong>Reactive Computation</strong>: Cells automatically update when dependencies change</li>\n<li><strong>Interactive Widgets</strong>: Slider control for dynamic parameter adjustment</li>\n<li><strong>Data Flow</strong>: Clear variable dependencies between cells</li>\n<li><strong>Dynamic Visualization</strong>: Charts and statistics that respond to user input</li>\n</ol>\n<h3 id=\"cell-dependencies\">Cell Dependencies</h3>\n<ul>\n<li>Cell 2: Creates the slider widget</li>\n<li>Cell 3: Displays the slider</li>\n<li>Cell 4: Generates data based on slider value</li>\n<li>Cell 5: Computes and displays statistics from generated data</li>\n<li>Cell 6: Creates visualization from generated data</li>\n</ul>\n<span class=\"paragraph\">Try adjusting the slider to see all cells update automatically!</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hbol",
+      "code_hash": "64ac4697a9658a21479fa3f0b931ed21",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "9bcfc5b02ecebe31b51ba47e56cd1f97",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "7df320a89d4e3ef1818e1118eb8b8523",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "5a58ca507e24e8b542c2be189d7914c2",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "a57aca14397afbd67f5215aa406ca2b8",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "d2a155fe786b14dc43d1c6ef6b560963",
+      "outputs": [],
+      "console": []
+    }
+  ]
+}
